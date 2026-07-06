@@ -1,4 +1,4 @@
-<h1 align="center">AMAN KOTHARI</h1>
+<h1 align="center">AMAN SHARMA</h1>
 <h3 align="center">📊 Aspiring Data Analyst | 🐍 Python Learner | 🚀 Building Projects One Step at a Time</h3>
 
 <p align="center">
